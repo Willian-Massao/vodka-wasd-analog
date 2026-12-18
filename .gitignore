@@ -1,0 +1,6 @@
+*.pdb
+*.obj
+*.lib
+*.exp
+*.log
+*.exe
